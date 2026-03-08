@@ -1,0 +1,25 @@
+[package]
+name = "ai-skill-manager"
+version = "0.1.0"
+description = "AI skill management desktop app for Copilot, Codex, and Claude Code"
+authors = ["William Tang"]
+license = "MIT"
+repository = "https://github.com/Icewind52/skillhub"
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "ai_skill_manager_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.5.6", features = [] }
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "6"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "2.10.3", features = [] }
+toml = "0.8"
+walkdir = "2"
